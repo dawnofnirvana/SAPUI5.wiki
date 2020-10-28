@@ -3,7 +3,7 @@
 * [One useful SAP UI5 tutorial site](https://sapui5.hana.ondemand.com/#/topic)
 
 ## Personal conclusion
-* [Overview](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Overview-of-Bonita)
+* [Installation](https://github.com/dawnofnirvana/SAPUI5/wiki/installation)
 * [Key Concepts](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Key-Concepts)
 * [Business Data and Modeling](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Business-Data-and-Modeling)
 * [Connector](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Connector)
