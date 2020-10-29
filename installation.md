@@ -17,12 +17,13 @@ And scroll down to the bottom, choose SAPUI5\
 Then we need to choose the corresponding version to download\
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/sapui5-download.jpg)
 
-After we get the ZIP file, we extract it to somewhere, I just extracted it to the root of C drive. And then let's go to the directory, we'll see the file structure as below:
+After we get the ZIP file, we extract it to somewhere, I just extracted it to the root of the C drive. And then let's go to the directory, we'll see the file structure as below:
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/WEBIDE-folder.jpg)
 If we open the orion.ini file, we can configure the port and host we want to listen to\
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/orioninit.jpg)
-Then open the browser and go to the port which we are listening to, and now we need an account to log in\
+Then open the browser and go to the port which we are listening to, like "http://host:port/webide/index.html". And now we need an account to log in\
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/WEBIDE-login.jpg)
 
-
+After you create your account, you should be able to log in and see the following page:
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/dashboard.jpg)
 Now since we have WEB IDE installed on our computer, let's move to the next chapter:[how to create our Odata Service for SAP UI5]()
