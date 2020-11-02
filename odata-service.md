@@ -14,10 +14,16 @@ Choose the attributes which we want to include in our structure<br/>
 Now we can define the key<br/>
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/DDIC3.jpg)<br/>
 After we save it, we can open Service Implementation folder and the operations have been auto-generated. Now I assume we don't need any more entity, we can register this service, hit the button as below:
-(pic)<br/>
-And we'll see the success message. Since now we have implemented the service, we need to add it into catalog. <br/>
-One good thing is that we don't need to maintain System Alias or to activate ICF nodes because there's someone already did this. On the other hand, our system has Embeded Deployment, therefore we can open "Service Maintainence" folder and click on GW_HUB, hit the "register" button and we are good now.
-(pic)
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/runtime-creation%20.jpg)<br/>
+And we'll see the success message. Since now we have implemented the service, we need to add it to catalog. <br/>
+One good thing is that we don't need to maintain System Alias because there's someone already did this( We can register it under S4FIN and activate the ICF node). On the other hand, our system has Embedded Deployment, therefore we can open "Service Maintainence" folder and click on S4GATEWAY, hit the "register" button and we are good now.
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/register-service.jpg)<br/>
 Click on the "SAP Gateway Client" button or use t-code '/IWFND/GW_CLIENT' to test the service we just created.
-(pic)
- 
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/SAP-gateway-client.jpg)<br/>
+In the above image, our URI  had format XML, but I changed it to JSON and then executed it so the result was telling. And the "metadata" in our URI means the structure and properties of the whole skeleton, here it showed the entity we created. However getting the entityset is not yet implemented, so let's go back to the service builder, and right click on the Service Implemention->POHeaderSet->GetEntitySet(Query), choose "go to ABAP workbench", then right click on Methods->Inherited Methods->POHEADERSET_GET_ENTITYSET, choose "Redfine". And here's where our ABAPers' working on the logical part to manipulate the data. We write code like below, then save and activate it.<br/>
+```   SELECT * UP TO 10 ROWS FROM ekko INTO CORRESPONDING FIELDS OF TABLE et_entityset. ```<br/>
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/redefination.jpg)
+Go back to the gateway client, execute URI request as below, then we can see the result of top 10 entries by our customized function.<br/>
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/get-poheaderset.jpg)
+
+So till now we have learned the simplest way to create a simple demo Odata service and how to register and test it, at next chapter I'll show how to write complex code for query.
