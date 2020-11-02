@@ -21,7 +21,7 @@ One good thing is that we don't need to maintain System Alias because there's so
 Click on the "SAP Gateway Client" button or use t-code '/IWFND/GW_CLIENT' to test the service we just created.
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/SAP-gateway-client.jpg)<br/>
 In the above image, our URI  had format XML, but I changed it to JSON and then executed it so the result was telling. And the "metadata" in our URI means the structure and properties of the whole skeleton, here it showed the entity we created. However getting the entityset is not yet implemented, so let's go back to the service builder, and right click on the Service Implemention->POHeaderSet->GetEntitySet(Query), choose "go to ABAP workbench", then right click on Methods->Inherited Methods->POHEADERSET_GET_ENTITYSET, choose "Redfine". And here's where our ABAPers' working on the logical part to manipulate the data. We write code like below, then save and activate it.<br/>
-```   SELECT * UP TO 10 ROWS FROM ekko INTO CORRESPONDING FIELDS OF TABLE et_entityset. ```<br/>
+```   SELECT * UP TO 10 ROWS FROM ekko INTO CORRESPONDING FIELDS OF TABLE et_entityset. ```<br/><br/>
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/redefination.jpg)
 Go back to the gateway client, execute URI request as below, then we can see the result of top 10 entries by our customized function.<br/>
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/get-poheaderset.jpg)
