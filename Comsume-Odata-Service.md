@@ -1,5 +1,36 @@
 In previous chapters, we learned how to create our Odata service involving CRUD and how to test it on gateway client, so let's move back to WEB IDE to consume our Odata service.<br/>
 The good news is we don't need to know much Javascript and XML if we just develop a simple application, like displaying the data we get directly from Odata service, because the WEB IDE provides us with layout editor by which we can simply drag and drop elements. But I still recommend those who will be developing front-end to learn some front-end skills so that you can develop some complexity and more features.<br/>
 I don't expect everybody to be skilled at Javascript or other front-end skillsets, therefore I'll teach you how to create a simple app with ABAP knowledge only.<br/>
+
+# Create the Project
 In the [first chapter](), we have SAP WEB IDE installed on our computers, let's run the server by clicking on the orion.exe, and go to the port we are listening. Log into WEB IDE link and create a new project from template.
 (pic)
+Choose SAPUI5Application template,
+(pic)
+Name the initial page
+(page)
+We would be able to see the file structure like this which follows MVC architecture. 
+(pic)
+# Add data source and data model
+Now let add the data source at first, check the 'manifest.json' file, look at the bottom, you can change the editor here. And click the data source tab  at the top
+(pic)
+Click on the + 
+(piuc)
+Choose our S4FIN system which we configured as our destination, then the system will ask for your credential. Type our username and password.
+(pic)
+Scroll down and find the Odata service created in the previous chapter, and then click on next
+(pic)
+After we add the Odata service, now go to models tab to create the model, click on the button 
+(pic)
+Select the data source from Odata service, we set it as the default model because we have only this one model for this demo app.
+(pic)
+# Create the front page
+We've finished setting up our data model, it's time to create our first page. Go to the 'view' folder we can see our init view here, right click on the view, choose 'open with', we can see two ways of opening it, hit "layout editor".
+(pic)
+Drag the list from the left panel to the view area, the list saves 3 lines of items by default, we want to make it dynamic, so delete the last two lines( right click on each line and choose delete)
+(pic)
+One thing worth mentioning is the 'Outline' tab at the left panel depicts the hierarchy of this view. 
+# Bind the data model to the view
+Look at the right side of this view, we can see two sections: "properties" and "events". Under "properties" we can see the data set is not defined, select the data model from dropbox or click on the chain icon so we can bind the data model to the view then choose POHeaderSet and click ok
+(pic)
+Now POHeaderSet is bound to this view, all its elements can be used in this view.
