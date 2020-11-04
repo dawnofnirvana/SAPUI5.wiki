@@ -1,0 +1,5 @@
+In previous chapters, we learned how to create our Odata service involving CRUD and how to test it on gateway client, so let's move back to WEB IDE to consume our Odata service.<br/>
+The good news is we don't need to know much Javascript and XML if we just develop a simple application, like displaying the data we get directly from Odata service, because the WEB IDE provides us with layout editor by which we can simply drag and drop elements. But I still recommend those who will be developing front-end to learn some front-end skills so that you can develop some complexity and more features.<br/>
+I don't expect everybody to be skilled at Javascript or other front-end skillsets, therefore I'll teach you how to create a simple app with ABAP knowledge only.<br/>
+In the [first chapter](), we have SAP WEB IDE installed on our computers, let's run the server by clicking on the orion.exe, and go to the port we are listening. Log into WEB IDE link and create a new project from template.
+(pic)
