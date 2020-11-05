@@ -33,4 +33,4 @@ One thing worth mentioning is the 'Outline' tab at the left panel depicts the hi
 # Bind the data model to the view
 Look at the right side of this view, we can see two sections: "properties" and "events". Under "properties" we can see the data set is not defined, select the data model from dropbox or click on the chain icon so we can bind the data model to the view then choose POHeaderSet and click ok
 (pic)
-Now POHeaderSet is bound to this view, all its elements can be used in this view.
+Now POHeaderSet is bound to this view, all its elements can be used in this view. Let's click on the List 
