@@ -37,7 +37,7 @@ Look at the right side of this view, we can see two sections: "properties" and "
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/view-binddata.png)
 Now POHeaderSet is bound to this view, all its elements can be used in this view. Let's click on the List, then click on the chain icons of title and description, we can now bind the attributes of POHeaderSet to these fields.
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/bind-elements.jpg)
-For some components, they have icons as their attributes. Just like the list here, we can click on the dialog box icon at Icon to pick our favorite icon. But we are just displaying PO header info here, we actually don't need the icon, so delete the icon text in the input field.
+For some components, they have icons as their attributes. Just like the list here, we can click on the dialog box icon at Icon to pick our favorite icon. But we are just displaying PO header info here, we actually don't need the icon, so delete the icon text in the input field.<br/>
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/edit-icon.jpg)
 Now try to run the app we can see the output like below:
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/firstpage.jpg)
