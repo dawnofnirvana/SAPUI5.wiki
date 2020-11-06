@@ -3,7 +3,7 @@ The good news is we don't need to know much Javascript and XML if we just develo
 I don't expect everybody to be skilled at Javascript or other front-end skillsets, therefore I'll teach you how to create a simple app with ABAP knowledge only.<br/>
 
 # Create the Project
-In the [first chapter](), we have SAP WEB IDE installed on our computers, let's run the server by clicking on the orion.exe, and go to the port we are listening. Log into WEB IDE link and create a new project from template.
+In the [first chapter](https://github.com/dawnofnirvana/SAPUI5/wiki/installation), we have SAP WEB IDE installed on our computers, let's run the server by clicking on the orion.exe, and go to the port we are listening. Log into WEB IDE link and create a new project from template.
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/project-creation.jpg)
 Choose SAPUI5Application template,
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/choose-template.jpg)
@@ -38,7 +38,7 @@ Look at the right side of this view, we can see two sections: "properties" and "
 Now POHeaderSet is bound to this view, all its elements can be used in this view. Let's click on the List, then click on the chain icons of title and description, we can now bind the attributes of POHeaderSet to these fields.
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/bind-elements.jpg)
 For some components, they have icons as their attributes. Just like the list here, we can click on the dialog box icon at Icon to pick our favorite icon. But we are just displaying PO header info here, we actually don't need the icon, so delete the icon text in the input field.<br/>
-![](https://github.com/dawnofnirvana/SAPUI5/blob/main/edit-icon.jpg)
+![](https://github.com/dawnofnirvana/SAPUI5/blob/main/edit-icon.jpg)<br/>
 Now try to run the app we can see the output like below:
 ![](https://github.com/dawnofnirvana/SAPUI5/blob/main/firstpage.jpg)
 It shows only one record, but remember we could see ten records in SAP system right? That's just one disadvantage of this platform, sometimes the code doesn't change per layout change, so we may need to check our code. Let right click on webapp->view->View1.view1.xml, open with->code editor. Let's add code 
