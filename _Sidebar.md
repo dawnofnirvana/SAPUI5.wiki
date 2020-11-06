@@ -5,9 +5,9 @@
 ## Personal conclusion
 * [Installation](https://github.com/dawnofnirvana/SAPUI5/wiki/installation)
 * [Odata Service](https://github.com/dawnofnirvana/SAPUI5/wiki/odata-service)
-* [Key Concepts](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Key-Concepts)
-* [Business Data and Modeling](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Business-Data-and-Modeling)
-* [Connector](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Connector)
+* [Query of Odata Service](https://github.com/dawnofnirvana/SAPUI5/wiki/Query-in-Odata-service)
+* [Consume Odata Service](https://github.com/dawnofnirvana/SAPUI5/wiki/Comsume-Odata-Service)
+* [Router]
 * [Contract](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Contract)
 * [Actor and Organization](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/Actor-and-Organization)
 * [UI Design](https://github.com/dawnofnirvana/Bonita_Project-SAPRequest-/wiki/UI-design(form-and-page))
