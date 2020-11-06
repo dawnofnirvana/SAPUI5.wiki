@@ -33,4 +33,19 @@ One thing worth mentioning is the 'Outline' tab at the left panel depicts the hi
 # Bind the data model to the view
 Look at the right side of this view, we can see two sections: "properties" and "events". Under "properties" we can see the data set is not defined, select the data model from dropbox or click on the chain icon so we can bind the data model to the view then choose POHeaderSet and click ok
 (pic)
-Now POHeaderSet is bound to this view, all its elements can be used in this view. Let's click on the List 
+Now POHeaderSet is bound to this view, all its elements can be used in this view. Let's click on the List, then click on the chain icons of title and description, we can now bind the attributes of POHeaderSet to these fields.
+(pic)
+For some components, they have icons as their attributes. Just like the list here, we can click on the dialog box icon at Icon to pick our favorite icon. But we are just displaying PO header info here, we actually don't need the icon, so delete the icon text in the input field.
+(pic)
+Now try to run the app we can see the output like below:
+(pic)
+It shows only one record, but remember we could see ten records in SAP system right? That's just one disadvantage of this platform, sometimes the code doesn't change per layout change, so we may need to check our code. Let right click on webapp->view->View1.view1.xml, open with->code editor. Let's add code 
+```
+items="{/POHeaderSet}"
+``` 
+at the following position to configure items iteration
+(pic)
+Let's run again and we can see the output as below:
+(pic)
+
+Now we've finished creating our first sample page, in the next chapter i'll show you how to realize router and routing.
