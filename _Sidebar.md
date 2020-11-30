@@ -7,5 +7,6 @@
 * [Query of Odata Service](https://github.com/dawnofnirvana/SAPUI5/wiki/Query-in-Odata-service)
 * [Consume Odata Service](https://github.com/dawnofnirvana/SAPUI5/wiki/Comsume-Odata-Service)
 * [Router](https://github.com/dawnofnirvana/SAPUI5/wiki/Router-and-routing)
+* [Deployment](https://sapyard.com/sapui5-tutorial-part-viii-deploy-my-first-sapui5-app-in-webide/)
 ## Other references
 * 
